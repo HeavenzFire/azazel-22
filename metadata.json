@@ -1,0 +1,6 @@
+{
+  "name": "Azazel 21 — Portrait Studio",
+  "description": "Interactive chroma-key portrait stage, backdrop compositor, and character study featuring Portrait 01 of Azazel 21.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
